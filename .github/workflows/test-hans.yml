@@ -1,0 +1,40 @@
+
+name: Test RO HANS Connection
+
+on:
+  push:
+    paths:
+      - '.github/workflows/test-hans.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+
+    steps:
+      - name: Fetch official news
+        run: |
+          curl --fail --show-error --location \
+            --connect-timeout 15 \
+            --max-time 30 \
+            --retry 2 \
+            "https://ro.hans-webgametw.com/hans-news.json" \
+            -o hans-news.json
+
+      - name: Validate announcement
+        run: |
+          python3 - <<'PY'
+          import json
+          with open("hans-news.json", encoding="utf-8") as f:
+              data = json.load(f)
+
+          for key in ("date", "ver", "title", "highlights"):
+              assert key in data, f"Missing field: {key}"
+
+          assert isinstance(data["highlights"], list)
+          print(json.dumps(data, ensure_ascii=False, indent=2))
+          PY
