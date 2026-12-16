@@ -1,24 +1,22 @@
 {
- "date": "2026-12-15",
- "ver": "V0.28.15",
- "title": "🎉 大改版上線！",
+ "date": "2026-12-16",
+ "ver": "V0.28.26",
+ "title": "維修更新完成",
  "highlights": [
-  "開放傭兵系統：廣場「傭兵團長」雇用，5 種職業、4 格裝備一起出戰",
-  "開放掛網場：挖礦場、獸人村湖畔釣魚場，按開始自動收穫，附獎勵一覽",
-  "個人副本強化：第四、五章，惡夢、地獄難度",
-  "每日個人王：每天一次，必掉可交易裝備",
-  "套裝圖鑑、公會升級（點數、圖徽、戰旗、公會王）",
-  "更新後請重新整理網頁"
+  "一般卡片改由伺服器結算（含組隊），以卡冊入帳為準",
+  "傭兵可插卡、公會倉庫調整",
+  "公會旗移到轉生師下方",
+  "遠征預設最高周目",
+  "更新後請重新整理網頁，舊版無法開局"
  ],
  "en": {
-  "title": "🎉 Major update is live!",
+  "title": "Update complete",
   "highlights": [
-   "Mercenaries: hire from the Mercenary Captain in town — 5 classes, 4 gear slots",
-   "Idle Grounds: Mine and lakeside Fishing Spot — press Start to collect, with a reward list",
-   "Solo Raids: Chapters 4 & 5, Nightmare and Hell difficulties",
-   "Daily Personal Boss: once a day, guaranteed tradable gear",
-   "Set Collection and Guild upgrades (points, emblems, flags, Guild Boss)",
-   "Please refresh the page after updating"
+   "Normal cards are now granted by the server (parties too)",
+   "Mercenary card slots, guild storage tweaks",
+   "Guild flags moved below the Rebirth NPC",
+   "Expeditions open at your highest lap",
+   "Please refresh — old versions cannot start a run"
   ]
  }
 }

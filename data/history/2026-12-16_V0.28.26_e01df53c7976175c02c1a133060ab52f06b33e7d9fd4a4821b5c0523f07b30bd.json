@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-16",
+ "ver": "V0.28.26",
+ "title": "維修更新完成",
+ "highlights": [
+  "一般卡片改由伺服器結算（含組隊），以卡冊入帳為準",
+  "傭兵可插卡、公會倉庫調整",
+  "公會旗移到轉生師下方",
+  "遠征預設最高周目",
+  "更新後請重新整理網頁，舊版無法開局"
+ ],
+ "en": {
+  "title": "Update complete",
+  "highlights": [
+   "Normal cards are now granted by the server (parties too)",
+   "Mercenary card slots, guild storage tweaks",
+   "Guild flags moved below the Rebirth NPC",
+   "Expeditions open at your highest lap",
+   "Please refresh — old versions cannot start a run"
+  ]
+ }
+}
