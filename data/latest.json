@@ -1,22 +1,18 @@
 {
  "date": "2026-12-16",
- "ver": "V0.28.26",
- "title": "傭兵插卡、公會調整與卡片掉落",
+ "ver": "V0.28.27",
+ "title": "公開頻道發言規則",
  "highlights": [
-  "傭兵身上的裝備可以插卡",
-  "一般卡片改為在結算時統一擲卡發放，組隊也一樣",
-  "普隆德拉的公會旗子移到轉生師下方",
-  "遠征選關預設最高周目",
-  "更新後請重新整理網頁，舊版無法開局"
+  "發言太快、太多或重複相似內容，會暫時不能發言",
+  "新帳號完成一場遊戲後，才能在大廳與新手頻道發言",
+  "密語、公會、隊伍頻道不受影響"
  ],
  "en": {
-  "title": "Mercenary cards, guild changes and card drops",
+  "title": "Public chat rules",
   "highlights": [
-   "You can socket cards into your mercenary's gear",
-   "Regular cards are now rolled and awarded at the end of a run, in parties too",
-   "The guild banners in Prontera have moved below the Rebirth NPC",
-   "Expeditions now open at your highest lap",
-   "Please refresh — old versions cannot start a run"
+   "Sending messages too fast, too often, or repeating similar text will temporarily block chatting",
+   "New accounts can chat in the lobby and newbie channels after finishing one run",
+   "Whispers, guild and party chats are not affected"
   ]
  }
 }
